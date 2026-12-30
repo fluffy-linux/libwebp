@@ -1,2 +1,2 @@
-#! /bin/sh -e
+#!/sw/bash/bin/sh -e
 exec autoreconf -fi

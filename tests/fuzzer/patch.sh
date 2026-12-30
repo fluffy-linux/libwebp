@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Fixes for https://github.com/google/fuzztest/issues/1124
 sed -i -e "s/-fsanitize=address//g" -e "s/-DADDRESS_SANITIZER//g" \
   ./cmake/FuzzTestFlagSetup.cmake

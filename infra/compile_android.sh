@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 # Copyright (c) 2021, Google Inc. All rights reserved.
 #
 # Redistribution and use in source and binary forms, with or without

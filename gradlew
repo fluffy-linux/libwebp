@@ -1,4 +1,4 @@
-#!/usr/bin/env sh
+#!/sw/bash/bin/sh
 
 #
 # Copyright 2015 the original author or authors.

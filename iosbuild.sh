@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 #
 # This script generates 'WebP.framework' and 'WebPDecoder.framework',
 # 'WebPDemux.framework' and 'WebPMux.framework'.

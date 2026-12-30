@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 #
 # This script generates 'WebP.xcframework', 'WebPDecoder.xcframework',
 # 'WebPDemux.xcframework' and 'WebPMux.xcframework'.

@@ -1,4 +1,4 @@
-#!/usr/bin/python
+#!/sw/python/bin/python3
 
 """distutils script for libwebp python module."""
 
